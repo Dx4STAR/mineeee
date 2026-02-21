@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raj & Vaiga Memory Lane</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="floating-bg" aria-hidden="true"></div>
+  <div class="cursor-trail" id="cursorTrail" aria-hidden="true"></div>
+
+  <main class="app" id="app">
+    <section class="screen active" id="introScreen" aria-labelledby="introHeading">
+      <div class="content-card intro-card">
+        <h1 id="introHeading" class="poetic-heading"></h1>
+        <p class="subtext">A little tale, a little test, and a lot of love.</p>
+        <button class="primary-btn" id="continueBtn">Continue</button>
+      </div>
+    </section>
+
+    <section class="screen" id="quizScreen" aria-live="polite">
+      <div class="content-card quiz-card">
+        <p class="question-count" id="questionCount"></p>
+        <h2 class="quiz-question" id="quizQuestion"></h2>
+        <div class="options" id="optionsContainer"></div>
+      </div>
+    </section>
+
+    <section class="screen" id="rewardScreen" aria-labelledby="rewardHeading">
+      <div class="content-card reward-card">
+        <h2 id="rewardHeading" class="reward-heading">For My Vaiga 💖</h2>
+        <p class="reward-message" id="rewardMessage">
+          My dearest Vaiga, every moment with you feels like poetry written by the stars.
+          You are my calm, my laughter, my sweetest forever — and no matter where life leads,
+          my heart will always choose you, today and every tomorrow.
+          <span class="signature">— Raj</span>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <button class="mute-btn" id="muteBtn" aria-pressed="false" title="Toggle background music">🔊 Music</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
